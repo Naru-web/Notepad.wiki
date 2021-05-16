@@ -16,17 +16,17 @@
 가장 큰 값 인덱스 값을 구해놓고 출력시 인덱스를 가진 배열의 값과
 사용자 값을 비교하여 결과 출력 
 
-`for (int i = 0; i < comResult.length - 1; i++) {`
-	`if (comResult[i] > comResult[i + 1]) {`
-		`index = i;				`
-`} `
+`for (int i = 0; i < comResult.length - 1; i++) {
+	if (comResult[i] > comResult[i + 1]) {
+		index = i;				
+} `
 
 
 ## -가위바위보 게임-
 
 1. 사용자 점수를 통해서 랭킹을 5위 까지 보여주는 로직 구현시 인덱스 값을 초과하면 ArrayindexoutOfBoundException 발생
    
-수정- rankingIndex++; 를 제약없이 두었기 때문에 인덱스가 배열의 범위를 초과하여 벗어난 순간 오류가 뜸
+**수정**- rankingIndex++; 를 제약없이 두었기 때문에 인덱스가 배열의 범위를 초과하여 벗어난 순간 오류가 뜸
       
 if(rankingIndex == 4) {
         rankingUpdate(winNumber, name);
@@ -42,9 +42,9 @@ if(rankingIndex == 4) {
 
 1. Serive 구현체와 viewer 클래스가 기능이 겹침, 불필요하게 생성자 주입이 늘어남
 
-생성자 주입을 최소하기 위해 Viewer 를 삭제 , service 클래스에 기능을 인계하여
-model : student , score
-Controller : repository 
-Viewer : Service
-클래스에 각각 나누어 관리 훨씬 더 역할과 기능이 깔끔해졌음 
+**수정** - 생성자 주입을 최소하기 위해 Viewer 를 삭제 , service 클래스에 기능을 인계하여
+       model : student , score
+       Controller : repository 
+       Viewer : Service
+       클래스에 각각 나누어 관리 훨씬 더 역할과 기능이 깔끔해졌음 
 
