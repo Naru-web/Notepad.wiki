@@ -16,10 +16,10 @@
 가장 큰 값 인덱스 값을 구해놓고 출력시 인덱스를 가진 배열의 값과
 사용자 값을 비교하여 결과 출력 
 
-`for (int i = 0; i < comResult.length - 1; i++) {
+for (int i = 0; i < comResult.length - 1; i++) {
 	if (comResult[i] > comResult[i + 1]) {
 		index = i;				
-} `
+} 
 
 
 ## -가위바위보 게임-
